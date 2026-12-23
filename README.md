@@ -747,7 +747,7 @@
 
 ## Swift 
 
-- [robbin/echo](https://github.com/robbin/echo) - Minimal personal macOS menu bar voice-to-text tool (Swift)
+- [robbin/echo](https://github.com/robbin/echo) - Echo — minimal native macOS menu bar voice-to-text app in pure Swift (zero dependencies)
 - [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) - Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.
 - [rileytestut/Delta](https://github.com/rileytestut/Delta) - Delta is an all-in-one classic video game emulator for non-jailbroken iOS devices.
 
