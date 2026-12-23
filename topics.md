@@ -1170,6 +1170,7 @@
 
 ## macos 
 
+- [robbin/echo](https://github.com/robbin/echo) - Echo — minimal native macOS menu bar voice-to-text app in pure Swift (zero dependencies)
 - [open-saas-directory/awesome-native-macosx-apps](https://github.com/open-saas-directory/awesome-native-macosx-apps) - Discover the best mac apps
 - [yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 - [wailsapp/wails](https://github.com/wailsapp/wails) - Create beautiful applications using Go
@@ -1320,7 +1321,6 @@
 
 ## others 
 
-- [robbin/echo](https://github.com/robbin/echo) - Minimal personal macOS menu bar voice-to-text tool (Swift)
 - [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) - Fastest and cheapest web agent
 - [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) - Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM 
 - [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) - A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API
@@ -1959,6 +1959,7 @@
 
 ## swift 
 
+- [robbin/echo](https://github.com/robbin/echo) - Echo — minimal native macOS menu bar voice-to-text app in pure Swift (zero dependencies)
 - [antlr/antlr4](https://github.com/antlr/antlr4) - ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or translating structured text or binary files.
 
 ## tailwindcss 
