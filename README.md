@@ -363,7 +363,7 @@
 - [LinMingQiang/flink-learn](https://github.com/LinMingQiang/flink-learn) - Learning Flink : Flink CEP,Flink Core,Flink SQL
 - [sunjincheng121/know_how_know_why](https://github.com/sunjincheng121/know_how_know_why) - For every learner
 - [itinycheng/flink-connector-clickhouse](https://github.com/itinycheng/flink-connector-clickhouse) - Flink SQL connector for ClickHouse. Support ClickHouseCatalog and read/write primary data, maps, arrays to clickhouse.
-- [didi/KnowStreaming](https://github.com/didi/KnowStreaming) - 一站式云原生实时流数据平台，通过0侵入、插件化构建企业级Kafka服务，极大降低操作、存储和管理实时流数据门槛
+- [didi/KnowStreaming](https://github.com/didi/KnowStreaming) - 云原生 Kafka 管理与治理平台｜Cloud-native Kafka management and governance platform
 - [Jrebel-i/LogiKM](https://github.com/Jrebel-i/LogiKM) - 一站式Apache Kafka集群指标监控与运维管控平台
 - [Jrebel-i/flinkx](https://github.com/Jrebel-i/flinkx) - Based on Apache Flink. support data synchronization/integration and streaming SQL computation.
 - [ft20082/flink-connector-redis](https://github.com/ft20082/flink-connector-redis) - A simple redis sql connector for Flink
